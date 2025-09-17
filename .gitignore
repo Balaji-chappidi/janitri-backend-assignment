@@ -1,0 +1,8 @@
+**/migrations/**
+!**/migrations
+!**/migrations/__init__.py
+**__pycache__/
+.env
+passenger_wsgi.py
+private_key.pem
+public_key.pem

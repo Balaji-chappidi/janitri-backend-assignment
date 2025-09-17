@@ -1,0 +1,15 @@
+asgiref==3.9.1
+cffi==2.0.0
+cryptography==46.0.1
+Django==5.2.6
+django-cors-headers==4.8.0
+django-environ==0.12.0
+djangorestframework==3.16.1
+djangorestframework_simplejwt==5.5.1
+pillow==11.3.0
+pycparser==2.23
+PyJWT==2.10.1
+PyMySQL==1.1.2
+pytz==2025.2
+sqlparse==0.5.3
+tzdata==2025.2
